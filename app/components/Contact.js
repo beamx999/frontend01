@@ -67,7 +67,7 @@ export default function Contact() {
                         {/* Contact Info */}
                         <div className="col-lg-4">
                             <div className="contact-card fade-in">
-                                <h3 className="mb-4" style={{ color: '#2c3e50', fontWeight: 600 }}>ติดต่อเราที่</h3>
+                                <h3 className="mb-4" style={{ color: '#2c3e50', fontWeight: 600 }}>ติดต่อเรา</h3>
                                 <div className="contact-info-item">
                                     <div className="contact-icon">
                                         <i className="fas fa-map-marker-alt" />
